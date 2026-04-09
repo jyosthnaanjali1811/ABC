@@ -1,0 +1,11 @@
+# Additional requirements for testing and security
+pytest==7.4.3
+pytest-cov==4.1.0
+python-magic==0.4.27
+flask-limiter==3.5.0
+marshmallow==3.20.1
+
+# Development dependencies
+black==23.9.1
+flake8==6.1.0
+isort==5.12.0
